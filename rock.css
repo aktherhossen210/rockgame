@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    text-align: center;
+    padding: 2rem;
+    background: rgb(245, 244, 242);
+   
+}
+h1{
+    background: linear-gradient(90deg,rgb(212, 17, 85) 0%, rgba(87, 199, 133, 1) 50%, rgb(111, 83, 237) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+h2{
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.game__rules{
+    margin: 1.5rem;
+    font-size: 1.7rem;
+    border: 1px solid;
+    padding: 0.8em;
+    background: rgba(2, 2, 2, 0.2);
+    backdrop-filter: blur(10px);
+    letter-spacing:normal;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    border-radius: 1rem;
+}
+
+fieldset{
+    width: clamp(569px, 90%, 1000px);
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    font-size: 2rem;
+    padding: 0.8rem;
+}
+
+.data input{
+    padding: 1.2rem;
+    width: 20rem;
+    border-radius: 1rem;
+    border: 1px solid black;
+}
+.data input::placeholder{
+    font-size: 1.8rem;
+}
